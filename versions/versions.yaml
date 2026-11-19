@@ -1,50 +1,50 @@
 {
-  "build_revision": 4,
-  "wp_cli": {
-    "version": "2.12.0",
-    "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c"
-  },
   "brotli": {
-    "version": "1.1.1",
     "commit": "db0631dfea829194206d269bc7b25d0908cdb97d",
+    "package_version": "1.1.1-0+tgi1",
     "sha256": "38f9c17ee36c2e930ce00975b50fcd246a8e5594c1bcf43cd56b14118786b82a",
-    "package_version": "1.1.1-0+tgi1"
+    "version": "1.1.1"
+  },
+  "build_revision": 5,
+  "extensions": {
+    "redis": {
+      "commit": "df4fab2de7fc327c54c94a13af2b9542e4fbd720",
+      "sha256": "79ecabd899e50a6efa56d9fc28a987a25d78deecc32fdd0fa9840b1b3d83740e",
+      "version": "6.3.0"
+    }
   },
   "php": {
     "8.4": {
-      "enabled": true,
       "base_image_family": "php:8.4-apache",
+      "build_from_source": true,
+      "enabled": true,
+      "minimum_version": "8.4.27",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
-      ],
-      "build_from_source": true,
-      "minimum_version": "8.4.27"
+      ]
     },
     "8.5": {
-      "enabled": true,
       "base_image_family": "php:8.5-apache",
+      "build_from_source": true,
+      "enabled": true,
+      "minimum_version": "8.5.12",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
-      ],
-      "build_from_source": true,
-      "minimum_version": "8.5.12"
+      ]
     },
     "9.2": {
-      "enabled": false,
       "base_image_family": "php:9.2-apache",
+      "enabled": false,
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ]
     }
   },
-  "extensions": {
-    "redis": {
-      "version": "6.3.0",
-      "commit": "df4fab2de7fc327c54c94a13af2b9542e4fbd720",
-      "sha256": "79ecabd899e50a6efa56d9fc28a987a25d78deecc32fdd0fa9840b1b3d83740e"
-    }
+  "wp_cli": {
+    "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+    "version": "2.12.0"
   }
 }

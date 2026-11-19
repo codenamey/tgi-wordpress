@@ -1,26 +1,26 @@
 {
   "php": {
     "8.4": {
-      "base": "debian:trixie-slim@sha256:62bd423aeee912639ca8ee681c2b762cb3e25137e0a92b20be455898a9f034ad",
+      "base": "debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2",
       "gpg_keys": "AFD8691FDAEDF03BDF6E460563F15A9B715376CA 9D7F99A0CB8F05C8A6958D6256A97AF7600A39A6 0616E93D95AF471243E26761770426E17EBBB3DD",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "source_commit": "e3eaff845f7a9f7259c31da54dce0320b47a3bbd",
-      "source_sha256": "dcf93923b0e38e0d5252b25b796520b5a47761a08b3488b6d0b5d1115764d3f0",
-      "version": "8.4.27"
+      "source_sha256": "0c8ec360e5dd8154f270b2fd50cd44ecc824e6ee39c85f911312b80d4daecd72",
+      "version": "8.4.28"
     },
     "8.5": {
-      "base": "debian:trixie-slim@sha256:62bd423aeee912639ca8ee681c2b762cb3e25137e0a92b20be455898a9f034ad",
+      "base": "debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2",
       "gpg_keys": "1198C0117593497A5EC5C199286AF1F9897469DC 49D9AF6BC72A80D6691719C8AA23F5BE9C7097D4 D95C03BC702BE9515344AE3374E44BC9067701A5",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "source_commit": "e3eaff845f7a9f7259c31da54dce0320b47a3bbd",
-      "source_sha256": "08bc2eba2a588654ade1357174aa646b761556c862dda0678345ee29ed481209",
-      "version": "8.5.12"
+      "source_sha256": "607602acaf0c3061818e9916ec44a058e8b3d43959a83862b9cd3ec7bf5b785f",
+      "version": "8.5.13"
     }
   },
   "schema": 1,
