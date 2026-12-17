@@ -5,7 +5,7 @@
     "sha256": "38f9c17ee36c2e930ce00975b50fcd246a8e5594c1bcf43cd56b14118786b82a",
     "version": "1.1.1"
   },
-  "build_revision": 5,
+  "build_revision": 6,
   "extensions": {
     "redis": {
       "commit": "df4fab2de7fc327c54c94a13af2b9542e4fbd720",
